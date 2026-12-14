@@ -1,4 +1,4 @@
-const K="dayai-7",T=["index.html", "manifest.webmanifest", "icon-192.png", "L10DA1.html", "L10DA2.html", "L11DA1.html", "L11DA2.html", "L12DA1.html", "L12DA2.html"];
+const K="dayai-8",T=["index.html", "manifest.webmanifest", "icon-192.png", "L10DA1.html", "L10DA2.html", "L11DA1.html", "L11DA2.html", "L12DA1.html", "L12DA2.html"];
 self.addEventListener("install",e=>e.waitUntil(caches.open(K).then(c=>c.addAll(T)).then(()=>self.skipWaiting())));
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(a=>Promise.all(a.filter(k=>k.startsWith("dayai-")&&k!==K).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 // bộ mắt: lấy bản đã tải; trang: lấy bản mới, mất mạng thì dùng bản đã tải

@@ -32,3 +32,13 @@ Bus Number 150 in Ho Chi Minh City.jpg | Tbaonguyen221 | CC0 | https://commons.w
 CSS Thaco Sightseeing 120SS, Lê Lợi Boulevard, Ho Chi Minh City, 2023 (01).jpg | Bahnfrend | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:CSS_Thaco_Sightseeing_120SS,_L%C3%AA_L%E1%BB%A3i_Boulevard,_Ho_Chi_Minh_City,_2023_(01).jpg
 Hanoi traffic.ogv | Nick Nguyen | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Hanoi_traffic.ogv
 Stratkruciĝo en Hanojo.webm | RG72 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Stratkruci%C4%9Do_en_Hanojo.webm
+
+Ảnh và video lớp học là cảnh dựng bằng máy tính (thư viện three.js, giấy phép MIT), không có người thật.
+
+Các bộ dữ liệu đã dùng để dạy máy mẫu. Không có ảnh người thật nào trong các tệp này, chỉ có con số máy rút ra:
+– SCB-Dataset (ảnh lớp học): chỉ dùng cho học tập, nghiên cứu, không dùng để kinh doanh.
+– COCO 2017 (ảnh xe).
+– TrashNet (ảnh rác), giấy phép MIT.
+– RealWaste (ảnh rác), giấy phép CC BY 4.0.
+– FER2013 (khuôn mặt): chỉ dùng cho học tập, nghiên cứu.
+– UIT-VSMEC (câu tiếng Việt): giấy phép CC BY-NC-SA.
